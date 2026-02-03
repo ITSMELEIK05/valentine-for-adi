@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Adi 💙</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="bg-music" loop>
+        <source src="assets/from-the-start.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="bg-container" class="bg-container"></div>
+    <div class="overlay"></div>
+
+    <button id="music-toggle" class="music-control">
+        <span id="music-icon">🎵</span>
+    </button>
+
+    <main class="container">
+        <div class="card" id="main-card">
+            <h1 id="proposal-text">Will you be my Valentine?</h1>
+            <div class="button-group">
+                <button id="yes-btn" class="btn yes">Yes 💙</button>
+                <button id="no-btn" class="btn no">No 😢</button>
+            </div>
+        </div>
+
+        <div class="success-container hidden" id="success-screen">
+            <div class="card success-card" id="capture-area">
+                <p class="personal-message">
+                    Hello Adi!!!! Thank you for saying yes to be my Valentine 💚 <br><br>
+                    I just want you to know that I am proud of you and I am always thankful to God that I have you! <br><br>
+                    I love you so so so so much!
+                </p>
+                <img id="success-gif" class="success-gif" alt="Success Image">
+            </div>
+            <button id="download-btn" class="btn download-btn">Save This Memory 📸</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
