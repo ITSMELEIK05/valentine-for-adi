@@ -1,14 +1,9 @@
-// CONFIG: Paste your full, unbroken Base64 strings below. Do not truncate or add ...
-// For GIFs, use a string starting with "data:image/gif;base64,"
-// For JPEGs, use a string starting with "data:image/jpeg;base64,"
-// For PNGs, use a string starting with "data:image/png;base64,"
+// CONFIG: No background image, just blue. Use local cat-smile.gif for the success image.
 const CONFIG = {
-    // 1. Paste your WHOLE background string here (it will be huge!)
-    backgroundBase64: "PASTE_YOUR_ENTIRE_BACKGROUND_STRING_HERE",
-
-    // 2. Paste your WHOLE image/gif string here
-    successImageBase64: "PASTE_YOUR_ENTIRE_GIF_OR_IMAGE_STRING_HERE",
-
+    // No background image
+    backgroundBase64: null,
+    // Use local GIF for the success image
+    successImagePath: "assets/cat-smile.gif",
     noMessages: ["Are you sure?", "Reconsider? 🥺", "Adi, please?", "Think again! 💙"]
 };
 
@@ -22,16 +17,12 @@ const musicToggle = document.getElementById('music-toggle');
 
 // Initialize
 function init() {
-    // Set background image from Base64
-    if (CONFIG.backgroundBase64 && CONFIG.backgroundBase64.startsWith('data:image/')) {
-        bgContainer.innerHTML = `<img src="${CONFIG.backgroundBase64}" alt="Background">`;
-    } else {
-        bgContainer.innerHTML = '';
-    }
-    // Set success image/gif from Base64
-    if (successGif && CONFIG.successImageBase64 && CONFIG.successImageBase64.startsWith('data:image/')) {
-        successGif.src = CONFIG.successImageBase64;
-        successGif.alt = "Success Image";
+    // Remove any background image, just keep the blue background (handled by CSS)
+    bgContainer.innerHTML = '';
+    // Set success image to local cat-smile.gif
+    if (successGif && CONFIG.successImagePath) {
+        successGif.src = CONFIG.successImagePath;
+        successGif.alt = "Cat Smile";
     }
 }
 

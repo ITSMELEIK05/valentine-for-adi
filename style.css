@@ -56,6 +56,15 @@ body {
 
 .success-card {
     border: 8px solid white;
+    max-width: 98vw;
+    max-height: 80vh;
+    box-sizing: border-box;
+    overflow: auto;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 .personal-message {
@@ -68,8 +77,25 @@ body {
 
 .success-gif {
     width: 100%;
+    max-width: 350px;
+    max-height: 40vh;
     border-radius: 15px;
     margin-top: 10px;
+    object-fit: contain;
+}
+.success-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(255,255,255,0.85);
+    z-index: 100;
+    overflow-y: auto;
 }
 
 /* Buttons */
